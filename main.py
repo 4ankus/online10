@@ -118,10 +118,10 @@ def refresh_single_token(current_token, decryption_key):
     }
 
 def update_github_json(updated_db_content):
-    gh_token = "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"
+    gh_token = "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"
     
     # Direct aapka repository path URL mein set kar diya gaya hai
-    url = "https://api.github.com/repos/2anku8092-afk/online10/contents/accounts.json"
+    url = "https://api.github.com/repos/4ankus/online10/contents/accounts.json"
     
     headers = {
         "Authorization": f"Bearer {gh_token}",
