@@ -138,7 +138,7 @@ def refresh_single_token(current_token, decryption_key):
 
 def update_github_json(updated_db_content):
     gh_token = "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"
-    url = "https://api.github.com/repos/4ankus/online10/contents/accounts.json"
+    url = "https://api.github.com/repos/4ankus/online10,/contents/accounts.json"
     headers = {"Authorization": f"Bearer {gh_token}", "Accept": "application/vnd.github.v3+json"}
     
     res = requests.get(url, headers=headers)
